@@ -1,0 +1,8 @@
+openai
+pymupdf
+python-docx
+sentence-transformers
+chromadb
+pandas
+openpyxl
+streamlit
